@@ -1,4 +1,4 @@
-# Languages/Scripts:
+## Languages/Scripts:
 
 * JS
 * TypeScript
@@ -7,6 +7,6 @@
 * HTML
 * CSS
 
-# Frameworks
+## Frameworks
 
 * React (for UI components)
