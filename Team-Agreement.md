@@ -5,4 +5,4 @@
 5. the productowner as a tech specialist is the first contact person for technical questions.
 6. the scrummaster has the overview of the progress in all areas and is responsible for the organization (meetings, coordination, time management, etc.).
 7. for design questions (frontend, images, names, etc.), the creative director is the first contact person and has the lase of a tie.
-8. everyone is obliged to have fun!st word in ca
+8. everyone is obliged to have fun!
