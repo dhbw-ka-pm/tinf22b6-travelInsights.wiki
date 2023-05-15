@@ -1,4 +1,4 @@
-The "ReiseApp" is intended to become a web application that serves as a source of information on special travel destinations for private individuals.
+"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals.
 
 As functions this should contain:
 
