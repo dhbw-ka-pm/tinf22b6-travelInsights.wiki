@@ -11,7 +11,7 @@ _**Welcome to the tinf22b6-travelInsights wiki!**_
 ### Our Team:
 
 Martin Schmidt - Product Owner<br>
-Stefan Mergl - Scrum Master & Protokollist<br>
+Stefan Mergl - Scrum Master & Transscript Writer<br>
 Nick Hörner - Creative Director<br>
 Marc Siegfarth - Tech<br>
 Len Vejsada - Tech<br>
