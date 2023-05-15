@@ -1,8 +1,5 @@
 Welcome to the tinf22b6-travelInsights wiki!
 
-# Sprache
-Wir verwenden JS+Typescript.
-
 # Architektur
 Wir teilen die Anwendung in einen Frontend- und Backend-Teil.
 
