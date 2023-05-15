@@ -1,4 +1,5 @@
-**For this project we're going to split the architecture in frontend and backend.**
+_**For this project we're going to split the architecture in frontend and backend.**_
+
 
 ## Backend
 
