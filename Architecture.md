@@ -2,9 +2,9 @@
 
 ## Backend
 
-In the backend area, data is to be converted into XML format via XSLT, which are then made available for the frontend.
+The backend area cyclically downloads data from various web services and converts it to XML format, which are then made available for the frontend.
 
 
 ## Frontend
 
-In the frontend area the data should be provided for the browser via HTML and CSS.  
+The frontend fetches the data from the backend and transforms it via XSLT to display it on the website with HTML and CSS.
