@@ -1,11 +1,12 @@
 _**Welcome to the tinf22b6-travelInsights wiki!**_
 <br>
 
-### Our Product:
+### ProductVision Statement
 
-**"TravelInsights"** is intended to become a web application that serves as a source of information on special travel destinations for private individuals.
-<br>
-<br>
+For **privat customers**, who wants to find **easy and fast a travel recommendation**, the **TravelInsights** is a **web application that that serves as a source of information on special travel destinations**.
+
+Unlike **Expedia or TUI**, our product has an **interactive world map for easier use**.
+
 
 
 ### Our Team:
