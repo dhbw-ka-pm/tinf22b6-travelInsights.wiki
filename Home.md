@@ -1,7 +1,7 @@
 _**Welcome to the tinf22b6-travelInsights wiki!**_
 <br>
 
-### ProductVision Statement
+### Product Vision Statement
 
 For **privat customers**, who wants to find **easy and fast a travel recommendation**, the **TravelInsights** is a **web application that that serves as a source of information on special travel destinations**.
 
