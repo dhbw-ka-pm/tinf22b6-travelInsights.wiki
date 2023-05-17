@@ -7,9 +7,9 @@ For **privat customers**, who wants to find **easy and fast a travel recommendat
 
 Unlike **Expedia or TUI**, our product has an **interactive world map for easier use**.
 
+<br><br>
 
-
-### Our Team:
+### Our Team
 
 Martin Schmidt - Product Owner<br>
 Stefan Mergl - Scrum Master & Transscript Writer<br>
