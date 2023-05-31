@@ -1,19 +1,19 @@
 **Angaben gemäß § 5 TMG:**
 <br>
-Max Mustermann
-Musterstraße 1
-12345 Musterstadt
+Max Mustermann<br>
+Musterstraße 1<br>
+12345 Musterstadt<br>
 <br><br>
 **Kontakt:**
 <br>
-Telefon: 01234-56789
-E-Mail: [info@mustermail.de]
+Telefon: 01234-56789<br>
+E-Mail: [info@mustermail.de]<br>
 <br><br>
 **Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:**
 <br>
-Max Mustermann
-Musterstraße 1
-12345 Musterstadt
+Max Mustermann<br>
+Musterstraße 1<br>
+12345 Musterstadt<br>
 <br><br>
 **Haftung für Inhalte**
 <br>
