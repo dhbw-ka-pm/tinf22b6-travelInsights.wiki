@@ -45,6 +45,12 @@ Etwas wichtig<br>
 Nicht sehr wichtig<br>
 Überhaupt nicht wichtig
 <br><br><br>
+**Buchen Sie für gewöhnlich immer über das selbe Reiseportal oder sogar im Reisebüro?**
+<br><br><br>
+Unterschiedlich<br>
+Immer im selben Reiseportal<br>
+Reisebüro
+<br><br><br>
 **Haben Sie weitere Funktionen oder Informationen, die Sie gerne in TravelInsights sehen würden?**
 <br><br>
 _(Bitte hier eintragen)_
