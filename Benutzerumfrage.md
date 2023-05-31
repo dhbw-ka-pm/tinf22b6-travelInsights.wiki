@@ -1,3 +1,5 @@
+[Link zur Umfrage](https://docs.google.com/forms/d/e/1FAIpQLSfw5I-7KTNrKVdR87BkM4DAuScySDU1lEByrtPo-JSCCuKN8A/viewform?usp=sf_link)
+<br><br>
 TravelInsights ist ein Reiseportal mit einer interaktiven Karte. Dort können sie sich Reiseinformationen zu unterschiedlichen Reisezielen einholen.
 <br><br>
 Zu den grundlegenden Funktionen gehören:<br> 
