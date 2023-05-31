@@ -1,3 +1,8 @@
+TravelInsights ist ein Reiseportal mit einer interaktiven Karte. Dort können sie sich Reiseinformationen zu unterschiedlichen Reisezielen einholen.
+<br>
+Zu den grundlegenden Funktionen gehören:<br> 
+Interaktive Karte, lokale Informationen zum Reiseziel, lokale Wetterinformationen,...
+<br>
 _Wir schätzen Ihr Feedback und möchten TravelInsights so nützlich wie möglich gestalten. Bitte nehmen Sie sich einen Moment Zeit, um diese kurze Umfrage auszufüllen._
 
 **Wie oft reisen Sie pro Jahr?**
