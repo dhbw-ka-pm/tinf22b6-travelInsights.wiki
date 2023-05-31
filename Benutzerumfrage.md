@@ -46,7 +46,9 @@ Nicht sehr wichtig<br>
 Überhaupt nicht wichtig
 <br><br><br>
 **Haben Sie weitere Funktionen oder Informationen, die Sie gerne in TravelInsights sehen würden?**
+<br><br>
 _(Bitte hier eintragen)_
 <br><br><br>
 **Haben Sie noch weitere Kommentare oder Anregungen für uns?**
+<br><br>
 _(Bitte hier eintragen)_
