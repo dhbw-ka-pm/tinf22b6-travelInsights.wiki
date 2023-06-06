@@ -21,8 +21,6 @@
 * Bei längeren Fahrten, die Option „Route mit Stops“, sodass man auf dem Weg ein paar Stops einlegen und Sehenswürdigkeiten mitnehmen kann. Optional mit Stellplätzen zum Übernachten (wenn mit Reisemobil/Bus unterwegs)
 * Aktuelle Events (falls in der Stadt)
 * Aktuelle Öffnungszeiten, Eintrittspreise, evtl.Auslastung von Restaurants und Outdoor Activities, vielleicht Bewertungen von Cafés, Läden etc., Vorgeschlagene Touren und sights( zusammengestellt für ein bzw. Mehrere Tage), Ärztesuche
-
-
 <br><br><br>
 **Haben Sie noch weitere Kommentare oder Anregungen für uns?**
 <br>
