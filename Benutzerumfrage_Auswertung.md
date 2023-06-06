@@ -1,3 +1,5 @@
+### Number of participants: 26 <br>
+
 
 <img width="421" alt="Poll01" src="https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/2246df3a-15b5-4766-aa32-173f05882bdc"><br>
 
