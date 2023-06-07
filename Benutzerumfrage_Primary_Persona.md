@@ -4,7 +4,7 @@ Our primary persona propably has the following demands regarding to our poll whi
 <br>
 <br>
 ### Picture & Name:<br>
-![PersonPic](https://pbs.twimg.com/media/BujrXIvCcAAjNMv.jpg)
+[PersonPic](https://pbs.twimg.com/media/BujrXIvCcAAjNMv.jpg)
 <br>
 Kalle Müller
 <br>
