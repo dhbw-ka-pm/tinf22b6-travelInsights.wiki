@@ -3,8 +3,9 @@
 Our primary persona propably has the following demands regarding to our poll which contained 26 Participants:
 <br>
 <br>
-### Picture & Name:<br>
-[PersonPic](https://pbs.twimg.com/media/BujrXIvCcAAjNMv.jpg)
+### Picture & Name:
+<br>
+![PersonPic](https://pbs.twimg.com/media/BwduGX7CQAAXYOy.jpg)
 <br>
 Kalle Müller
 <br>
