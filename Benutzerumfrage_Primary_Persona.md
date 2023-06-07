@@ -1,8 +1,8 @@
-# Our Primary Persona / Target Person:
+## Our Primary Persona / Target Person:
+<br>
+Our primary persona propably has the following demands regarding to our poll which contained 26 Participants:
 <br>
 <br>
-## Our primary persona propably has the following demands regarding to our poll which contained 26 Participants:
-
 ### Picture & Name:
 ![PersonPic](https://pbs.twimg.com/media/BujrXIvCcAAjNMv.jpg)
 <br>
