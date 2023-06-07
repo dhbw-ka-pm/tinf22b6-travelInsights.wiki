@@ -12,7 +12,7 @@ Kalle Müller
 <br>
 **Details:**
 <br>
-Karl friedrich is 28 years old and comes from Hamburg. He works as a construction worker and earns 2100€ net. He is a very extroverted person and loves to go out with friends or to travel. He values branded products in terms of clothing and luxury food and drinks. Usually he goes on vacation with his friends 2 to 3 times a year, for example Mallorca. But also adventure vacations like Thailand or Norway belong to his preferences. He is a spontaneous person in general and tends to spontaneous purchases.
+Kalle Müller is 28 years old and comes from Hamburg. He works as a construction worker and earns 2100€ net. He is a very extroverted person and loves to go out with friends or to travel. He values branded products in terms of clothing and luxury food and drinks. Usually he goes on vacation with his friends 2 to 3 times a year, for example Mallorca. But also adventure vacations like Thailand or Norway belong to his preferences. He is a spontaneous person in general and tends to spontaneous purchases.
 <br>
 <br>
 **Goal:**
