@@ -1,8 +1,8 @@
-**I = indipendent
-N = negotiable
-V = valuable
-E = estimateable
-S = small
+**I = indipendent<br>
+N = negotiable<br>
+V = valuable<br>
+E = estimateable<br>
+S = small<br>
 T = testable**
 
 
