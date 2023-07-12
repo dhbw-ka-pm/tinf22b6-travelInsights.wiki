@@ -1,3 +1,7 @@
+## Our Team
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/41e73ec1-afc7-41d1-92ed-f9989a7a9c13)
+<br><br>
+
 ## Team Agreement<br>
 <br>
 1. As a team, we support each other. No one is left to fend for themselves.<br>
