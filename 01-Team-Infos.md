@@ -1,4 +1,4 @@
-##Team Agreement<br>
+## Team Agreement<br>
 <br>
 1. As a team, we support each other. No one is left to fend for themselves.<br>
 2. Everyone should play to their individual strengths in the different areas.<br>
@@ -12,7 +12,7 @@
 ![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/444d2b5e-d73d-449d-b982-da0e6bbddad8)
 <br><br><br>
 
-##Definition of Done<br>
+## Definition of Done<br>
 <br>
 1. Code complete<br>
 2. Code tested<br>
