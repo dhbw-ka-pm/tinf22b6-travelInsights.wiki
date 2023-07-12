@@ -106,6 +106,7 @@ _(Bitte hier eintragen)_
 * Erfahrungen mit Buchungen, zB einem Tagesausflug bei einem lokalen (einheimischen) Anbieter
 * Weiter so!
 * Umfrage eindeutiger gestalten :D Wie unterscheidet sich ein Urlaub von einer Abenteuer-Outdoorreise? Was ist ein Städtetrip? Was ist wenn ich auf unterschiedlichen Reiseportalen aber nie im Reisebüro buche? Sonst gut :) Befrag mich gerne wieder :D
+<br><br>
 
 ## Primary Persona & Story
 <br>
@@ -114,7 +115,9 @@ Our primary persona propably has the following demands regarding to our poll whi
 <br>
 **Picture & Name:**
 <br>
+
 ![PersonPic](https://pbs.twimg.com/media/BwduGX7CQAAXYOy.jpg)
+
 <br>
 Kalle Müller
 <br>
@@ -138,3 +141,53 @@ As he opened the platform, the digital world of travel unfolded before him, much
 With a single, decisive click, the proposal sprang to life on his screen. The interactive map smoothly transitioned, as if in a playful dance, from Spain to the verdant landscapes of Tuscany. Rich images of the locales, paired with comprehensive information about charming local hotels and a plethora of engaging activity suggestions, lured him further into this virtual adventure.
 
 After a moment of contemplation, he felt the magnetic pull of decision. The charm of Tuscany, coupled with the vibrant spirit of Spain, had swayed him. With a few more swift, confident clicks, the deal was sealed. His vacation was booked, as if by magic, transforming his longing into an upcoming adventure, without him having to leave the comfort of his home.
+<br><br><br>
+
+**I = indipendent<br>
+N = negotiable<br>
+V = valuable<br>
+E = estimateable<br>
+S = small<br>
+T = testable**
+
+<br>____________________________________________________<br>
+
+
+**1. Reisvorschlägeanzeige**<br>
+I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
+N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
+V = Steigert der Produktwert -> Einstieg von Neukunden wird erleichtert<br>
+E = Kein besonders großer Aufwand<br>
+S = Als einzelne Funktion klein genug<br>
+T = Direkt testbar
+<br><br>
+
+**2. Lokale Informationen zum Reiseort**<br>
+I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
+N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
+V = Steigert den Produktwert stark -> Nutzer bekommen Impressionen und werden kauffreudiger<br>
+E = Mittlerer Aufwand aber in der Zeit problemlos machbar<br>
+S = Als einzelne Funktion klein genug<br>
+T = Direkt testbar
+<br><br>
+
+## INVEST 
+
+**3. Bilder**<br>
+I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
+N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
+V = Steigert den Produktwert stark -> Nutzer bekommen Impressionen und werden kauffreudiger<br>
+E = Kein besonders großer Aufwand<br>
+S = Als einzelne Funktion klein genug<br>
+T = Direkt testbar
+<br><br>
+
+**4. Lokale Informationen zu Aktivitäten**<br>
+I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
+N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
+V = Steigert den Produktwert stark -> Nutzer bekommen Impressionen und werden kauffreudiger<br>
+E = Mittlerer Aufwand aber in der Zeit problemlos machbar<br>
+S = Als einzelne Funktion klein genug<br>
+T = Direkt testbar
+<br><br><br>
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/1b0b7fd2-b38a-4d0c-9b05-73d29f0c97c9)
