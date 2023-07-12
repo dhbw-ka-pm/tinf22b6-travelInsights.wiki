@@ -27,7 +27,7 @@
 <br>
 <br>
 
-### Iteration 3 - Finalize Project & Bug Fixes<br>
+### Iteration 3 - Finalize Project & Bug Fixing<br>
 <br>
 - prioritise: what to do / what to queue / what to drop<br>
 - documentation -> presentation<br>
