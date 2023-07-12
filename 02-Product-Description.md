@@ -12,3 +12,4 @@ As functions this should contain:
 Additional functions:
 4. A function to add and delete own travel locations and information
 
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/a22c77d0-8843-4e8c-a2f1-7cf6f52e1a29)
