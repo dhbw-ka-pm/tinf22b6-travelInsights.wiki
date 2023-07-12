@@ -1,40 +1,40 @@
-### Iteration 0 - Finding Phase
+### Iteration 0 - Finding Phase<br>
 <br>
-- get project approved
-- setup infrastructure for project (IDEs, Frameworks,...)
-- learn about the skills of team members
-- splitting the team for preferred work 
-- workout repository and working conventions
-<br>
-<br>
-
-### Iteration 1 - Prototype
-<br>
-- learn to use Leaflet Framework
-- create logo and design
-- extend wiki
-- code first APIs and functions (Landingpage, map, impressum,...)
-- get known your customers (poll, persona, stories,...)
+- get project approved<br>
+- setup infrastructure for project (IDEs, Frameworks,...)<br>
+- learn about the skills of team members<br>
+- splitting the team for preferred work <br>
+- workout repository and working conventions<br>
 <br>
 <br>
 
-### Iteration 2 - Extend Functions & Bug Fixing
+### Iteration 1 - Prototype<br>
 <br>
-- learn to use React Framework
-- several bug fixes
-- extend functions (map pins, infocards, locations, search bar on landing page,...)
-- integrate APIs (Google, Wikipedia, DB)
+- learn to use Leaflet Framework<br>
+- create logo and design<br>
+- extend wiki<br>
+- code first APIs and functions (Landingpage, map, impressum,...)<br>
+- get known your customers (poll, persona, stories,...)<br>
 <br>
 <br>
 
-### Iteration 3 - Finalize Project & Bug Fixes
+### Iteration 2 - Extend Functions & Bug Fixing<br>
 <br>
-- prioritise: what to do / what to queue / what to drop
-- documentation -> presentation
-- several bugfixes
-- frontend adjustments (buttons, frames, colors, sizes, icons,...)
-- be done with the project on time
-- party hard!
+- learn to use React Framework<br>
+- several bug fixes<br>
+- extend functions (map pins, infocards, locations, search bar on landing page,...)<br>
+- integrate APIs (Google, Wikipedia, DB)<br>
+<br>
+<br>
+
+### Iteration 3 - Finalize Project & Bug Fixes<br>
+<br>
+- prioritise: what to do / what to queue / what to drop<br>
+- documentation -> presentation<br>
+- several bugfixes<br>
+- frontend adjustments (buttons, frames, colors, sizes, icons,...)<br>
+- be done with the project on time<br>
+- party hard!<br>
 
 
 
