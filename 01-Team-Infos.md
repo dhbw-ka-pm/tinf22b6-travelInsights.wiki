@@ -16,7 +16,7 @@
 
 ![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/444d2b5e-d73d-449d-b982-da0e6bbddad8)
 
-<br><br><br>
+<br><br>
 
 ## Definition of Done<br>
 <br>
