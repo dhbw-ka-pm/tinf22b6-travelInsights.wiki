@@ -1,14 +1,13 @@
 ## Product Vision Statement
 <br>
-For **privat customers**, who wants to find **easy and fast a travel recommendation**, the **TravelInsights** is a **web application that serves as a source of information on special travel destinations**.<br>
+For privat customers, who wants to find easy and fast a travel recommendation, the TravelInsights is a web application that serves as a source of information on special travel destinations.<br>
 <br>
-Unlike **Expedia or TUI**, our product has an **interactive world map for easier use**.<br>
+Unlike Expedia or TUI, our product has an interactive world map for easier use.<br>
 <br>
 
 ## Genral Description
-
 <br>
-_"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals._<br>
+"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals.
 <br><br>
 
 ## Functions
@@ -22,7 +21,8 @@ _possible additional information: hotels, restaurants, special local activities,
 4. Dark mode for local brief information window (button + time connected)<br>
 5. Travel warnings (Auswärtiges Amt)<br>
 <br><br>
-**Additional functions:**<br>
+
+**Additional functions:** <br>
 4. A function to add and delete own travel locations and information<br>
 <br>
 
