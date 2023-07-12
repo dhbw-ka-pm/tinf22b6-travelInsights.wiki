@@ -1,6 +1,6 @@
-"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals.
+_"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals._
 
-As functions this should contain:
+**As functions this should contain:**
 
 1. An interactive world map with marked travel destinations
 2. Additional information about the travel destinations such as weather data, local brief information 
@@ -9,7 +9,8 @@ As functions this should contain:
 4. Dark mode for local brief information window (button + time connected)
 5. Travel warnings (Auswärtiges Amt)
 
-Additional functions:
+**Additional functions:**
 4. A function to add and delete own travel locations and information
 
-![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/a22c77d0-8843-4e8c-a2f1-7cf6f52e1a29)
+
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/cc978d35-fda2-4f92-98d9-5a33de823c4e)
