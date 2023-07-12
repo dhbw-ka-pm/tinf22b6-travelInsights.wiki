@@ -1,4 +1,4 @@
-### Iteration 0 - Finding Phase<br>
+### Iteration 0 - Finding Phase ✅<br>
 <br>
 - get project approved<br>
 - setup infrastructure for project (IDEs, Frameworks,...)<br>
@@ -8,7 +8,7 @@
 <br>
 <br>
 
-### Iteration 1 - Prototype<br>
+### Iteration 1 - Prototype ✅<br>
 <br>
 - learn to use Leaflet Framework<br>
 - create logo and design<br>
@@ -18,7 +18,7 @@
 <br>
 <br>
 
-### Iteration 2 - Extend Functions & Bug Fixing<br>
+### Iteration 2 - Extend Functions & Bug Fixing ✅<br>
 <br>
 - learn to use React Framework<br>
 - several bug fixes<br>
