@@ -14,9 +14,9 @@ Finding a free API was quite impossible but we found another source for the need
 <br><br><br>
 
 
-**## Landing-Page**
+## Landing-Page
 
-### Goal: 
+**Goal:**
 Build and design the landing-page
 
 ### Solution Steps:
@@ -31,20 +31,20 @@ None of our group knew react well, but with agile collaboration we were able to 
 <br><br><br>
 
 
-## #20 #9
-Goal:
+## Landing Page v2.0
+**Goal:**<br>
 
-Improve the landing-page
+Improve the landing-page<br>
+<br>
+**Solution Steps:**<br>
 
-Solution Steps:
+We have adapted the design of the landing-page and added the function to the search that you can execute the search with the enter key.<br>
+<br>
+**Problems And Solutions:**<br>
 
-We have adapted the design of the landing-page and added the function to the search that you can execute the search with the enter key.
-
-Problems And Solutions:
-
-The different HTML containers and the formatting of the moving-picture background kept us busy for a long time.
-
-Screenshots:
+The different HTML containers and the formatting of the moving-picture background kept us busy for a long time.<br>
+<br>
+**Screenshots:**<br>
 
 <img width="1440" alt="grafik" src="https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/122724021/867b98bd-a94d-4c2c-9ed4-6d103f74c6ba">
 <br><br><br>
