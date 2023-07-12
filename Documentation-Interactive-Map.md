@@ -1,4 +1,4 @@
-## Landing-Page
+## Interactive Map
 
 **Goal:**<br>
 Implement an interavtive world map<br>
