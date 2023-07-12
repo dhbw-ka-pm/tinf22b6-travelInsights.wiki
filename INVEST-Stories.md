@@ -42,3 +42,5 @@ V = Steigert den Produktwert stark -> Nutzer bekommen Impressionen und werden ka
 E = Mittlerer Aufwand aber in der Zeit problemlos machbar<br>
 S = Als einzelne Funktion klein genug<br>
 T = Direkt testbar
+<br><br><br>
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/1b0b7fd2-b38a-4d0c-9b05-73d29f0c97c9)
