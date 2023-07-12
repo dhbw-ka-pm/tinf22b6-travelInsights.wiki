@@ -6,7 +6,6 @@
 - splitting the team for preferred work <br>
 - workout repository and working conventions<br>
 <br>
-![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/d8ffef1e-8e71-4547-99dc-43887d4eb6fd)
 <br>
 
 ### Iteration 1 - Prototype<br>
