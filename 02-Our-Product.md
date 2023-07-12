@@ -1,10 +1,12 @@
-## Product Vision Statement<br>
+## Product Vision Statement
 <br>
 For **privat customers**, who wants to find **easy and fast a travel recommendation**, the **TravelInsights** is a **web application that serves as a source of information on special travel destinations**.<br>
 <br>
 Unlike **Expedia or TUI**, our product has an **interactive world map for easier use**.<br>
 <br>
-## Genral Description<br>
+
+## Genral Description
+
 <br>
 _"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals._<br>
 <br><br>
