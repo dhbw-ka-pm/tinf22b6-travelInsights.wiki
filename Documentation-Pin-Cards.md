@@ -11,3 +11,6 @@ We had to build a weather SVG out of the weather.xslt and also had to compile al
 <br>
 **Screenshots:**<br>
 ![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/7298c1c2-db43-44af-bd3b-79f0fbda0005)
+
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/ac19384c-77d0-4e05-82c7-0ab1b67acc8b)
+
