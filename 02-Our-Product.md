@@ -10,7 +10,10 @@ Unlike **Expedia or TUI**, our product has an **interactive world map for easier
 <br>
 _"TravelInsights" is intended to become a web application that serves as a source of information on special travel destinations for private individuals._<br>
 <br><br>
-**As functions this should contain:**<br>
+
+## Functions
+
+**As functions this should contain:** <br>
 <br>
 1. An interactive world map with marked travel destinations<br>
 2. Additional information about the travel destinations such as weather data, local brief information <br>
