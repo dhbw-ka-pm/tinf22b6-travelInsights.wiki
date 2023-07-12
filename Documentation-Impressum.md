@@ -4,7 +4,7 @@
 Implement an Impressum<br>
 <br>
 **Solution Steps:**<br>
-Some research was needed to fill the impressum with its content. But in fact it was only one react element to create.<br>
+Some research was needed to fill the impressum with its content. But in fact it was only one react element to create and link it to the "Impressum" button to open a new page.<br>
 <br>
 **Problems And Solutions:**<br>
 No problems.<br>
