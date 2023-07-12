@@ -1,5 +1,7 @@
 _**Welcome to the tinf22b6-travelInsights wiki!**_
 <br>
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/8ac79add-f825-4bf2-a7b9-ad8cd43f6b1c)
+<br>
 
 ### Product Vision Statement
 
