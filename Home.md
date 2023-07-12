@@ -11,14 +11,8 @@ Unlike **Expedia or TUI**, our product has an **interactive world map for easier
 
 <br><br>
 
-### Our Team
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/a7b965b4-b33d-4862-a1bf-36f97016cbf7)
 
-Martin Schmidt - Product Owner<br>
-Stefan Mergl - Scrum Master & Transscript Writer<br>
-Nick Hörner - Creative Director<br>
-Marc Siegfarth - Tech<br>
-Len Vejsada - Tech<br>
-Benjamin Bies - Tech
 
 
 
