@@ -72,7 +72,7 @@ _(Bitte hier eintragen)_
 
 ## Auswertung Benutzerumfrage
 
-**Number of participants: 26** <br>
+_Number of participants: 26_ <br>
 
 
 <img width="421" alt="Poll01" src="https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/2246df3a-15b5-4766-aa32-173f05882bdc"><br>
@@ -84,19 +84,19 @@ _(Bitte hier eintragen)_
 
 **Haben Sie weitere Funktionen oder Informationen, die Sie gerne in TravelInsights sehen würden?**
 <br>
-* Tipps zur Vorbereitung auf die Reise
-* Bewerbungen von anderen Nutzern
-* Kostenvergleich zwischen orten
-* Evtl. eine Integration von Komoot mit Routenvorschlägen zum Sport machen (Komoot bietet Routen zum Rennrad/MTB fahren, Joggen, Wandern etc. an) am gewünschten Zielort. Ist aber natürlich ein ziemlich spezifisches Feature.
-* versteckte „Highlight“- Punkte
-* ÖPNV-Schnittstelle
-* Attraktionen und sportplätze gyms etc
-* Evtl Bilder
-* Eine Möglichkeit Restaurants und Hotels nach Kriterien wie Preis oder ähnlichem zu filtern.
-* Kategorien wie z.B. Hundefreundliche POIs in der Umgebung, Wandergebiete, wie viele Zimmer ein Hotel hat
-* Bei längeren Fahrten, die Option „Route mit Stops“, sodass man auf dem Weg ein paar Stops einlegen und Sehenswürdigkeiten mitnehmen kann. Optional mit Stellplätzen zum Übernachten (wenn mit Reisemobil/Bus unterwegs)
-* Aktuelle Events (falls in der Stadt)
-* Aktuelle Öffnungszeiten, Eintrittspreise, evtl.Auslastung von Restaurants und Outdoor Activities, vielleicht Bewertungen von Cafés, Läden etc., Vorgeschlagene Touren und sights( zusammengestellt für ein bzw. Mehrere Tage), Ärztesuche
+* Tipps zur Vorbereitung auf die Reise<br>
+* Bewerbungen von anderen Nutzern<br>
+* Kostenvergleich zwischen orten<br>
+* Evtl. eine Integration von Komoot mit Routenvorschlägen zum Sport machen (Komoot bietet Routen zum Rennrad/MTB fahren, Joggen, Wandern etc. an) am gewünschten Zielort. Ist aber natürlich ein ziemlich spezifisches Feature.<br>
+* versteckte „Highlight“- Punkte<br>
+* ÖPNV-Schnittstelle<br>
+* Attraktionen und sportplätze gyms etc<br>
+* Evtl Bilder<br>
+* Eine Möglichkeit Restaurants und Hotels nach Kriterien wie Preis oder ähnlichem zu filtern.<br>
+* Kategorien wie z.B. Hundefreundliche POIs in der Umgebung, Wandergebiete, wie viele Zimmer ein Hotel hat<br>
+* Bei längeren Fahrten, die Option „Route mit Stops“, sodass man auf dem Weg ein paar Stops einlegen und Sehenswürdigkeiten mitnehmen kann. Optional mit Stellplätzen zum Übernachten (wenn mit Reisemobil/Bus unterwegs)<br>
+* Aktuelle Events (falls in der Stadt)<br>
+* Aktuelle Öffnungszeiten, Eintrittspreise, evtl.Auslastung von Restaurants und Outdoor Activities, vielleicht Bewertungen von Cafés, Läden etc., Vorgeschlagene Touren und sights( zusammengestellt für ein bzw. Mehrere Tage), Ärztesuche<br>
 <br><br>
 
 **Haben Sie noch weitere Kommentare oder Anregungen für uns?**
@@ -134,42 +134,15 @@ It's time to experience new adventures and find fresh travel destinations withou
 <br>
 **Story:**
 <br>
-At the cusp of a new day, Kalle once again found himself touched by the gentle pang of wanderlust, the irresistible longing for a delightful escapade with his closest friends. However, with a heart full of adventure but a schedule too packed to accommodate the tedious intricacies of trip planning, Kalle desired a straightforward solution. It was then that he remembered the convenience of TravelInsights.com, an innovative platform that promised to resolve his conundrum.
-
-As he opened the platform, the digital world of travel unfolded before him, much like a high-tech interactive globe. His cursor hovered over the interactive map, glowing softly against the website's sleek interface. As if by serendipity, three captivating offers instantly sparked his interest like three glowing stars in the digital travel constellation - and there it was, the promising allure of Tuscany and Spain. 
-
-With a single, decisive click, the proposal sprang to life on his screen. The interactive map smoothly transitioned, as if in a playful dance, from Spain to the verdant landscapes of Tuscany. Rich images of the locales, paired with comprehensive information about charming local hotels and a plethora of engaging activity suggestions, lured him further into this virtual adventure.
-
-After a moment of contemplation, he felt the magnetic pull of decision. The charm of Tuscany, coupled with the vibrant spirit of Spain, had swayed him. With a few more swift, confident clicks, the deal was sealed. His vacation was booked, as if by magic, transforming his longing into an upcoming adventure, without him having to leave the comfort of his home.
-<br><br><br>
-
-**I = indipendent<br>
-N = negotiable<br>
-V = valuable<br>
-E = estimateable<br>
-S = small<br>
-T = testable**
-
-<br>____________________________________________________<br>
-
-
-**1. Reisvorschlägeanzeige**<br>
-I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
-N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
-V = Steigert der Produktwert -> Einstieg von Neukunden wird erleichtert<br>
-E = Kein besonders großer Aufwand<br>
-S = Als einzelne Funktion klein genug<br>
-T = Direkt testbar
+At the cusp of a new day, Kalle once again found himself touched by the gentle pang of wanderlust, the irresistible longing for a delightful escapade with his closest friends. However, with a heart full of adventure but a schedule too packed to accommodate the tedious intricacies of trip planning, Kalle desired a straightforward solution. It was then that he remembered the convenience of TravelInsights.com, an innovative platform that promised to resolve his conundrum.<br>
+<br>
+As he opened the platform, the digital world of travel unfolded before him, much like a high-tech interactive globe. His cursor hovered over the interactive map, glowing softly against the website's sleek interface. As if by serendipity, three captivating offers instantly sparked his interest like three glowing stars in the digital travel constellation - and there it was, the promising allure of Tuscany and Spain. <br>
+<br>
+With a single, decisive click, the proposal sprang to life on his screen. The interactive map smoothly transitioned, as if in a playful dance, from Spain to the verdant landscapes of Tuscany. Rich images of the locales, paired with comprehensive information about charming local hotels and a plethora of engaging activity suggestions, lured him further into this virtual adventure.<br>
+<br>
+After a moment of contemplation, he felt the magnetic pull of decision. The charm of Tuscany, coupled with the vibrant spirit of Spain, had swayed him. With a few more swift, confident clicks, the deal was sealed. His vacation was booked, as if by magic, transforming his longing into an upcoming adventure, without him having to leave the comfort of his home.<br>
 <br><br>
 
-**2. Lokale Informationen zum Reiseort**<br>
-I = Ist eine unabhängige Funktion (Grundbetrieb wird nicht beeinflusst)<br>
-N = Ist verhandelbar, da es nicht sonderlich viel Ressourcen erfordert<br>
-V = Steigert den Produktwert stark -> Nutzer bekommen Impressionen und werden kauffreudiger<br>
-E = Mittlerer Aufwand aber in der Zeit problemlos machbar<br>
-S = Als einzelne Funktion klein genug<br>
-T = Direkt testbar
-<br><br>
 
 ## INVEST 
 
