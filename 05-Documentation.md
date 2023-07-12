@@ -1,7 +1,7 @@
 ## Country Information
 
 **Goal:**<br>
-Get Information about Destinations<br>
+Get Information about Destinations ✅<br>
 <br>
 **Solution Steps:**<br>
 First, we needed a source of information on travel locations. Since it was hard to find a free API that provided this data, we used an Excel table that contained actual data from Google. The table was then compiled into an XML document and integrated into the DB.<br>
@@ -16,25 +16,24 @@ Finding a free API was quite impossible but we found another source for the need
 
 ## Landing-Page
 
-**Goal:**
-Build and design the landing-page
+**Goal:**<br>
+Build and design the landing-page ✅<br>
 
-### Solution Steps:
-First we created the landing-page. Second, our designer has created a design. After that, we added the individual components we needed on the page. Finally, we added the functions of the individual components and linked them to the other pages, if necessary.
+### Solution Steps:<br>
+First we created the landing-page. Second, our designer has created a design. After that, we added the individual components we needed on the page. Finally, we added the functions of the individual components and linked them to the other pages, if necessary.<br>
+<br>
+### Problems And Solutions:<br>
+None of our group knew react well, but with agile collaboration we were able to solve this problem.<br>
+<br>
 
-### Problems And Solutions:
-None of our group knew react well, but with agile collaboration we were able to solve this problem.
-
-
-### Screenshots:
+### Screenshots:<br>
 <img width="1417" alt="grafik" src="https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/122724021/6f89677b-93b3-4dea-8fc5-baf384449102">
 <br><br><br>
 
 
 ## Landing Page v2.0
 **Goal:**<br>
-
-Improve the landing-page<br>
+Improve the landing-page ✅<br>
 <br>
 **Solution Steps:**<br>
 
@@ -53,7 +52,7 @@ The different HTML containers and the formatting of the moving-picture backgroun
 ## Interactive Map
 
 **Goal:**<br>
-Implement an interavtive world map<br>
+Implement an interavtive world map ✅<br>
 <br>
 **Solution Steps:**<br>
 First we had to learn about the React framework and leaflet. After that, we implemented the map as a leaflet component, integrating the map data via a Google API.<br>
@@ -70,7 +69,7 @@ None of our group knew leaflet well, but with agile collaboration we were able t
 ## Info Cards
 
 **Goal:**<br>
-Implement Info Cards and its content<br>
+Implement Info Cards and its content ✅<br>
 <br>
 **Solution Steps:**<br>
 The Info Cards were filled via the DB from our Country Information Source.<br>
@@ -86,7 +85,7 @@ Some information were provided for the wrong country, which got bugfixed.<br>
 ## Pin Cards
 
 **Goal:**<br>
-Implement Pin Cards and its content<br>
+Implement Pin Cards and its content ✅<br>
 <br>
 **Solution Steps:**<br>
 Once we had the destination information, we supplemented the pin markers on the map with a pop up that presented a brief overview of the location. We also added current weather data for the next 2 days and today as well as a download button, which allows you to download the information about this destination as an XML document.<br>
@@ -103,7 +102,7 @@ We had to build a weather SVG out of the weather.xslt and also had to compile al
 ## Impressum
 
 **Goal:**<br>
-Implement an Impressum<br>
+Implement an Impressum ✅<br>
 <br>
 **Solution Steps:**<br>
 Some research was needed to fill the impressum with its content. But in fact it was only one react element to create and link it to the "Impressum" button to open a new page.<br>
