@@ -9,7 +9,9 @@
 7. For design questions (frontend, images, names, etc.), the creative director is the first contact person and has the lase of a tie.<br>
 8. Everyone is obliged to have fun!<br>
 <br><br>
+
 ![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/444d2b5e-d73d-449d-b982-da0e6bbddad8)
+
 <br><br><br>
 
 ## Definition of Done<br>
@@ -19,7 +21,9 @@
 3. Code reviewed<br>
 4. Code approved by at least 2 members<br>
 <br><br>
+
 ![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/26c15dd5-698e-41d5-8b4f-eea6d558f3dd)
+
 <br><br><br>
 
 
