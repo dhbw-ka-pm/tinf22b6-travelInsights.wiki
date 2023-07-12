@@ -9,3 +9,6 @@ The backend area cyclically downloads data from various web services and convert
 ## Frontend
 
 The frontend fetches the data from the backend and transforms it via XSLT to display it on the website with HTML and CSS.
+
+
+![image](https://github.com/dhbw-ka-pm/tinf22b6-travelInsights/assets/113697513/06b50714-72f0-4ebb-8fc9-840e31fbc8d4)
